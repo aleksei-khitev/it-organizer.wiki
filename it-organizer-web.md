@@ -2,7 +2,7 @@
 This module is responsible for launching the Organizing and for work of UI, based on Spring Boot.
 
 # Spring Boot
-The main class for Spring Boot is [ru.akhitev.organizer.Main.java](https://github.com/aleksei-khitev/it-organizer/blob/ui_based_on_spring_mvc/it-organizer-web/src/main/java/ru/akhitev/organizer/Main).
+The main class for Spring Boot is [ru.akhitev.organizer.Main](https://github.com/aleksei-khitev/it-organizer/blob/ui_based_on_spring_mvc/it-organizer-web/src/main/java/ru/akhitev/organizer/Main.java).
 Server port, data base and other settings are set in the configuration file [resources/application.yml](https://github.com/aleksei-khitev/it-organizer/blob/ui_based_on_spring_mvc/it-organizer-web/src/main/resources/application.yml).
 
 # Controllers
